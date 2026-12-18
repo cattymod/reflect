@@ -1,5 +1,7 @@
 # CattyMod Reflect
 
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/cattymod/reflect)
+
 CattyMod Reflect is a [TurboWarp Trampoline](https://trampoline.turbowarp.org) clone built to run on Cloudflare Workers. It is used by CattyMod to provide several Scratch-related services through a single endpoint.
 
 Unlike a traditional Trampoline deployment, Reflect runs entirely on Cloudflare Workers, making use of its built-in caching and request handling capabilities.
