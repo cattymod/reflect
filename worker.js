@@ -562,9 +562,10 @@ async function handle(request, env) {
       headers
     });
   }
-// Redirect the homepage to cattymod.app/reflect
+
+  // Redirect the homepage to cattymod.app/docs/reflect
 if (pathname === "/") {
-  return Response.redirect("https://cattymod.app/reflect", 302);
+  return Response.redirect("https://cattymod.app/docs/reflect", 302);
 }
   return new Response("Not found", {
     status: 404,
