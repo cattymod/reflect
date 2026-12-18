@@ -32,7 +32,7 @@ If you're using it in your new code, follow the Docs below, and use `reflect.cat
 
 ## Documentation
 
-You can find the documentation on [CattyMod Docs](https://docs.cattymod.app/reflect)
+You can find the documentation on [CattyMod Docs](https://docs.cattymod.app/reflect).
 
 ## Source Code
 
