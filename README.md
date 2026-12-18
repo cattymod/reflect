@@ -8,7 +8,7 @@ Unlike a traditional Trampoline deployment, Reflect runs entirely on Cloudflare 
 
 A public instance is available at [reflect.cattymod.app](https://reflect.cattymod.app).
 
-The root URL redirects to the [CattyMod Reflect page](https://cattymod.app/reflect).
+The root URL redirects to the [CattyMod Reflect Docs](https://cattymod.app/docs/reflect).
 
 ## Features
 
